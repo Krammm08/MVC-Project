@@ -10,9 +10,22 @@
 }
 
 body {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+  margin-bottom: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Plus Jakarta Sans', sans-serif;
     background-color: var(--bg-light);
     color: #212529;
+}
+
+body > .container-fluid {
+  flex: 1 0 auto;
+}
+
+body > .footer {
+  flex-shrink: 0;
+    
 }
 
 .portfolio-hero,
